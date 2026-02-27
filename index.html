@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short Vive - Share Your Moments</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="login-page" class="auth-container">
+        <div class="auth-box">
+            <h1 class="logo">Short Vive</h1>
+            <form id="login-form">
+                <input type="text" placeholder="Phone number, username, or email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Log In</button>
+            </form>
+            <div class="divider">
+                <span>OR</span>
+            </div>
+            <div class="fb-login">
+                <a href="#"><i class="fab fa-facebook-square"></i> Log in with Facebook</a>
+            </div>
+            <a href="#" class="forgot-password">Forgot password?</a>
+        </div>
+        <div class="auth-box signup-box">
+            <p>Don't have an account? <a href="#">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Home Feed Page (Hidden by default) -->
+    <div id="home-page" class="hidden">
+        <nav class="navbar">
+            <div class="nav-content">
+                <h1 class="logo">Short Vive</h1>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+                <div class="nav-icons">
+                    <i class="fas fa-home"></i>
+                    <i class="far fa-paper-plane"></i>
+                    <i class="far fa-plus-square"></i>
+                    <i class="far fa-compass"></i>
+                    <i class="far fa-heart"></i>
+                    <div class="nav-profile-pic"></div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="main-container">
+            <div class="feed-container">
+                <!-- Stories Section -->
+                <div class="stories-card">
+                    <div class="story">
+                        <div class="story-img"></div>
+                        <span>Your Story</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-img"></div>
+                        <span>user1</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-img"></div>
+                        <span>user2</span>
+                    </div>
+                </div>
+
+                <!-- Posts Feed -->
+                <div id="posts-feed">
+                    <!-- Posts will be injected here by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="user-profile">
+                    <div class="nav-profile-pic large"></div>
+                    <div class="user-info">
+                        <span class="username">manus_user</span>
+                        <span class="fullname">Manus AI</span>
+                    </div>
+                    <a href="#" class="switch-btn">Switch</a>
+                </div>
+                <div class="suggestions">
+                    <div class="suggestions-header">
+                        <span>Suggestions For You</span>
+                        <a href="#">See All</a>
+                    </div>
+                    <!-- Suggestion items -->
+                    <div class="suggestion-item">
+                        <div class="nav-profile-pic"></div>
+                        <div class="user-info">
+                            <span class="username">suggested_user</span>
+                            <span class="status">Followed by user1 + 2 more</span>
+                        </div>
+                        <a href="#" class="follow-btn">Follow</a>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
